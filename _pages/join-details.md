@@ -57,7 +57,7 @@ permalink: /join/details/
 <section class="editorial-section">
 <h2 class="editorial-section-heading">§ How to Apply</h2>
 <div class="editorial-panel" markdown="0">
-<p>Please email the following materials to <a href="mailto:hfwang@email.unc.edu">hfwang@email.unc.edu</a>:</p>
+<p>Please email the following materials to <a href="mailto:{{ site.email }}">{{ site.email }}</a>:</p>
 <ol>
 <li>Curriculum vitae</li>
 <li>A brief cover letter or research statement describing previous research experience, future interests, and potential fit with the laboratory</li>

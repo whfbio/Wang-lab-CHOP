@@ -13,6 +13,6 @@ permalink: /join/
 <p>This is an opportunity to help launch a new lab at CHOP and Penn, take ownership of independent and collaborative projects, and build experimental and computational platforms from the ground up.</p>
 <div class="pub-actions">
 <a href="{{ site.url }}{{ site.baseurl }}/join/details/" class="btn-pill btn-website">More details</a>
-<a href="mailto:hfwang@email.unc.edu" class="btn-pill btn-bib">Contact</a>
+<a href="mailto:{{ site.email }}" class="btn-pill btn-bib">Contact</a>
 </div>
 </div>
