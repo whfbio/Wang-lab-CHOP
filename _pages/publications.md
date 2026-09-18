@@ -14,6 +14,14 @@ permalink: /publications/
 <div class="publication">
 <div class="publication-type">Article</div>
 <div class="publication-body">
+<h3><a href="https://www.nature.com/articles/s41467-026-77609-7" target="_blank" rel="noopener noreferrer">Cardiac fibroblast deletion of PTBP1 modulates the profibrotic response by alternative splicing.</a></h3>
+<p class="publication-meta">Ricketts, S. N., Farber, G. M., Verma, S. K., Dong, Y., Xie, Y., Takasugi, P. R., Chen, S., Du, L., <strong>Wang, H.</strong>, ... &amp; Qian, L. · Nature Communications</p>
+</div>
+</div>
+
+<div class="publication">
+<div class="publication-type">Article</div>
+<div class="publication-body">
 <h3><a href="https://www.nature.com/articles/s44161-026-00861-z" target="_blank" rel="noopener noreferrer">Spatially guided in vivo single-cell functional genomics of postnatal heart.</a></h3>
 <p class="publication-meta"><strong>Wang, H.</strong>*, Dong, Y.*, Song, Y.*, Colon, M., Grosso, C., Yapundich, N., Ricketts, S., Liu, X., Farber, G., Liu, S. L., Qian, Y., Qian, L. and Liu, J. · Nature Cardiovascular Research · *co-first author</p>
 </div>
