@@ -47,6 +47,25 @@ permalink: /team/
 </div>
 </section>
 
+{% if site.data.people.size > 0 %}
+<section class="editorial-section">
+<h2 class="editorial-section-heading">§ Lab Members</h2>
+
+<div class="team-grid" markdown="0">
+{% for member in site.data.people %}
+<div class="team-card">
+<img src="{{ "/images/" | append: member.photo | relative_url }}" class="team-photo team-member-photo" alt="{{ member.name }}" loading="lazy">
+<h4 class="team-name">{{ member.name }}</h4>
+<p class="team-info">{{ member.info }}</p>
+{% if member.email %}
+<a href="mailto:{{ member.email }}">{{ member.email }}</a>
+{% endif %}
+</div>
+{% endfor %}
+</div>
+</section>
+{% endif %}
+
 {% if site.data.team_members.size > 0 %}
 <section class="editorial-section">
 <h2 id="open-roles" class="editorial-section-heading">§ Open Roles</h2>

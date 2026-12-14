@@ -34,6 +34,13 @@
     transition: none;
   }
 
+  .team-member-photo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    object-position: center 35%;
+  }
+
   &:hover .team-photo {
     transform: none;
   }
